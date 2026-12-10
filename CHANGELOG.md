@@ -8,6 +8,17 @@ changed for you, in plain words.
 
 ## [Unreleased]
 
+## [0.12.2] - 2026-12-10
+
+Version bump to match `gascoigne-cli` 0.12.2: no SDK API changes. The native engine now carries the CLI's single
+`web` optimizer. It needs `gascoigne-cli` 0.12.2 in proxy mode.
+
+### In short
+
+- **Native engine matches the CLI.** `html`, `http`, `aria` and `websearch` are one optimizer, `web`, as in the CLI.
+  Old ids in a config file are rewritten when it loads; a config that uses the `web` keys needs 0.12.2 or later.
+- Nothing changes in the Python, TypeScript, Go, Java, .NET and Rust APIs.
+
 ## [0.12.0] - 2026-11-23
 
 The last minor release before GA: stricter typed answers in Python, TypeScript and Rust, a faster failure when the
